@@ -1,0 +1,6 @@
+{
+  "name": "FoodieHub",
+  "description": "Curated chef-crafted gourmet food ordering with multi-facet dietary filtering, customization, cart promos, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
